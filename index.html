@@ -1,0 +1,141 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111124"><meta name="description" content="Маленькая зимняя загадка. Три песни, три слова и один сюрприз."><meta name="robots" content="noindex,nofollow"><title>Три песни до рассвета</title>
+<script>
+if (/^#player=[123](?:&|$)/.test(location.hash)) document.documentElement.classList.add('player-tab');
+</script>
+<style>
+:root{color-scheme:dark;--night:#111124;--gold:#f5d090;--text:#fff4eb;--muted:#dccdd5;--rose:#d8a5b9;--edge:#f8d9a449}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--night);color:var(--text);font:1rem/1.55 system-ui,sans-serif}button,input,a{-webkit-tap-highlight-color:transparent}a,button,input{touch-action:manipulation}button,input{font:inherit}button{cursor:pointer}a{color:var(--gold);text-underline-offset:.22em}a:hover{color:#fff}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,serif;font-weight:400}button:disabled{cursor:default} [hidden]{display:none!important}
+.night{position:fixed;inset:0;z-index:-3;overflow:hidden;background:radial-gradient(ellipse at 52% 90%,#6d4051 0%,#2c203c 41%,transparent 70%),linear-gradient(#0d1025,#282341 75%,#301f3a)}.moon{position:absolute;top:10%;left:76%;width:clamp(75px,14vw,205px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 34%,#fff4df,#edc2ad 86%);box-shadow:0 0 70px #ffe0bb65,0 0 170px #e29eba44;animation:breathe 9s ease-in-out infinite alternate}.moon:after{content:'';display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(ellipse at 38% 62%,#b97f9830 6%,transparent 23%),radial-gradient(ellipse at 72% 23%,#b97f983b 3%,transparent 17%)}.land{position:absolute;inset:auto 0 0;width:100%;height:44%;min-height:230px;opacity:.9}.aurora{position:absolute;left:-20%;top:2%;width:115%;height:37%;transform:rotate(-7deg);filter:blur(45px);background:radial-gradient(ellipse,#aa699445,transparent 65%);animation:float 13s ease-in-out infinite alternate}.star{position:absolute;border-radius:50%;background:#fff4ce;box-shadow:0 0 8px #ffdf9a;animation:breathe 4s ease-in-out infinite alternate}.snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}.lights{position:absolute;inset:auto 0 3.7%}.lights i{position:absolute;width:4px;height:4px;background:#ffc480;border-radius:50%;box-shadow:0 0 13px 4px #f8b66c57;animation:breathe 3s ease-in-out infinite alternate}
+.wrap{max-width:1050px;margin:auto;padding:clamp(22px,5vw,56px) clamp(18px,5vw,48px) 28px}.head{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--edge);padding-bottom:14px}.mark,.kicker,.number{font-size:.875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}.quiet{background:#181424a6;border:1px solid var(--edge);border-radius:99px;color:var(--text);padding:8px 14px;min-height:44px}.quiet:hover{background:#402a48}.intro{padding:clamp(34px,6vw,80px) 0 30px;text-align:center;animation:appear .75s ease both}.intro h1{font-size:clamp(2.85rem,8vw,6.2rem);line-height:.95;letter-spacing:-.055em;margin:14px 0 20px;text-shadow:0 5px 50px #090411}.intro h1 em{color:var(--gold);font-weight:400}.intro .copy{max-width:535px;margin:auto;color:var(--muted);font-size:clamp(1rem,2.4vw,1.15rem)}.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.track{min-width:0;position:relative;padding:18px 17px;border-radius:19px;border:1px solid var(--edge);background:linear-gradient(145deg,#2b223bee,#141021f0);transition:transform .25s,border-color .25s;animation:appear .7s ease both;animation-delay:calc(var(--i)*100ms)}.track:hover{transform:translateY(-3px);border-color:#f5d090a0}.record{float:right;display:grid;place-items:center;width:44px;aspect-ratio:1;border-radius:50%;border:1px solid #e7bd7c82;background:repeating-radial-gradient(circle,#181226 0 3px,#5b3d5e 4px 5px);box-shadow:0 0 22px #efbd7630}.record:after{content:'';width:10px;aspect-ratio:1;border-radius:50%;background:var(--gold)}.track h2{min-height:2.4em;font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.16;margin:7px 0 6px}.track a{display:inline-flex;align-items:center;min-height:44px;gap:6px;font-weight:650}.track details{border-top:1px solid var(--edge);margin-top:7px;padding-top:8px}.track summary{cursor:pointer;color:var(--muted);min-height:44px;padding:9px 0}.track details p{color:#f1dce4;padding-bottom:4px}.track details[open] p{animation:appear .3s ease both}.unlock{margin:21px auto 0;padding:19px;max-width:680px;background:#191426ed;border:1px solid var(--edge);border-radius:19px}.unlock label{display:block;font-weight:650;margin-bottom:7px}.entry{display:flex;gap:9px}.entry input{min-width:0;flex:1;color:var(--text);font-size:16px;background:#0e0b19;border:1px solid #d1a9c879;border-radius:10px;padding:10px 12px;min-height:48px}.entry input::placeholder{color:#bbafc0}.primary{border:1px solid #fae0b5;background:#f5d090;color:#30162b;min-height:48px;border-radius:10px;padding:10px 17px;font-weight:750;transition:transform .18s,box-shadow .24s}.primary:hover{transform:translateY(-2px);box-shadow:0 5px 25px #f5d09050}.feedback{margin-top:8px;min-height:1.55em;color:var(--muted)}.wrong{animation:shake .32s ease}.endnote{text-align:center;color:#e0cad7;font-size:.875rem;padding-top:18px}
+.reveal{max-width:720px;margin:clamp(26px,7vw,72px) auto;text-align:center;animation:appear .65s ease both}.envelope{display:grid;place-items:center;width:clamp(160px,45vw,248px);aspect-ratio:1.55;margin:22px auto 27px;position:relative;background:#b76a87;border:1px solid #f5d09080;border-radius:10px;box-shadow:0 0 75px #f5d09040;perspective:450px}.envelope:before{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(146deg,#d698a9 49.8%,transparent 50%) left/50% 100% no-repeat,linear-gradient(214deg,#d698a9 49.8%,transparent 50%) right/50% 100% no-repeat,linear-gradient(#c68599,#9a4c68)}.flap{position:absolute;inset:0 0 35%;clip-path:polygon(0 0,100% 0,50% 94%);background:linear-gradient(#f2b5b6,#c98199);transform-origin:top;transition:transform .6s ease}.stamp{z-index:1;display:grid;place-items:center;width:48px;aspect-ratio:1;border-radius:50%;background:#843955;border:1px solid #ffc999;color:#ffdbac;font-size:23px;box-shadow:0 3px 12px #61263e88;transition:opacity .35s}.envelope.open .flap{transform:rotateX(150deg)}.envelope.open .stamp{opacity:0}.reveal h2{font-size:clamp(2.15rem,6vw,4.1rem);line-height:1.05;margin:12px 0}.reveal .muted{color:var(--muted);margin-bottom:8px}.letter{position:relative;isolation:isolate;text-align:left;background:linear-gradient(145deg,#fff0dc,#f2d9ce);color:#451e36;border:1px solid #f1c486;border-radius:21px;padding:clamp(24px,6vw,57px);box-shadow:0 10px 100px #f1c48637;animation:letter .85s cubic-bezier(.22,.8,.32,1) both}.letter:before{content:'';position:absolute;inset:9px;border:1px solid #9a57605a;border-radius:13px;pointer-events:none}.letter .kicker{color:#7f3656}.letter h2{margin:12px 0 20px}.letter section{border-top:1px solid #975b6338;margin:19px 0 0;padding-top:14px;animation:appear .65s both;animation-delay:calc(var(--i)*120ms + .2s)}.letter h3{font-size:1.42rem;margin-bottom:5px;color:#762e52}.letter p{max-width:56ch}.signature{font:italic 1.6rem Georgia,serif;margin:24px 0 0}.again{margin-top:20px}.burst{position:fixed;z-index:2;left:50%;top:44%;pointer-events:none;animation:burst 1.1s ease-out both;color:#ffe6a8;font-size:1.1rem}
+@keyframes appear{from{opacity:0;transform:translateY(13px)}to{opacity:1;transform:translateY(0)}}@keyframes letter{from{opacity:0;transform:translateY(35px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes breathe{from{opacity:.52}to{opacity:1}}@keyframes float{to{transform:translate(21%,10%) rotate(7deg)}}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}@keyframes burst{from{opacity:1;transform:translate(-50%,-50%) scale(.5)}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1.5)}}body.still *,body.still *:before,body.still *:after{animation:none!important;transition:none!important}body.still .snow{visibility:hidden}@media(max-width:690px){.tracks{grid-template-columns:1fr;gap:10px}.track h2{min-height:0}.track{padding:12px 15px}.track summary{min-height:38px}.intro{padding-bottom:23px}.head .mark{letter-spacing:.075em}.moon{top:11%;left:77%}}@media(max-width:380px){.entry{flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="player.css">
+</head><body>
+<div class="night" aria-hidden="true"><div class="aurora"></div><div id="stars"></div><div class="moon"></div><svg class="land" viewBox="0 0 1000 280" preserveAspectRatio="none"><path fill="#735369" d="M0 207L134 131 190 159 303 80 424 169 532 111 641 165 781 89 896 146 1000 104V280H0Z"/><path fill="#3a2f4a" d="M0 216Q130 154 248 203T448 212T689 175T1000 193V280H0Z"/><path fill="#1a192d" d="M0 230Q140 212 285 229T550 223T780 230T1000 218V280H0Z"/><g id="pines"></g></svg><div class="lights" id="lights"></div></div><canvas class="snow" id="snow" aria-hidden="true"></canvas>
+<main class="wrap"><header class="head"><span class="mark">❅ &nbsp; Зимнее послание</span></header>
+<div id="puzzle"><section class="intro"><p class="kicker">Маленький сюрприз для тебя</p><h1>Три песни<br><em>до рассвета</em></h1><p class="copy">В каждой песне Ax and the Hatchetmen спрятано одно слово. Собери три слова по порядку, чтобы открыть сюрприз.</p></section>
+<div class="tracks" aria-label="Три песни">
+<article class="track" style="--i:1"><span class="record" aria-hidden="true"></span><p class="number">Слово 1</p><h2 lang="en">Stay // Honestly</h2><button type="button" class="listen" title="Открыть плеер в новой вкладке" data-track="1" data-title="Stay // Honestly">Открыть плеер<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4 M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><details><summary>Подсказка</summary><p>Во втором куплете найди слово между «some» и «away».</p></details></article>
+<article class="track" style="--i:2"><span class="record" aria-hidden="true"></span><p class="number">Слово 2</p><h2 lang="en">Hotel Room</h2><button type="button" class="listen" title="Открыть плеер в новой вкладке" data-track="2" data-title="Hotel Room">Открыть плеер<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4 M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><details><summary>Подсказка</summary><p>Послушай первую строку. Нужное слово стоит между «much» и «tell».</p></details></article>
+<article class="track" style="--i:3"><span class="record" aria-hidden="true"></span><p class="number">Слово 3</p><h2 lang="en">Funny Valentine</h2><button type="button" class="listen" title="Открыть плеер в новой вкладке" data-track="3" data-title="Funny Valentine">Открыть плеер<svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4 M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><details><summary>Подсказка</summary><p>После проигрыша звучит вопрос. Возьми последнее слово этого вопроса.</p></details></article>
+</div>
+<form class="unlock" id="unlock"><label for="guess">Какая фраза получилась?</label><div class="entry"><input id="guess" type="text" placeholder="Три слова по порядку" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" maxlength="80" required aria-describedby="feedback"><button class="primary" type="submit">Открыть сюрприз</button></div><p id="feedback" class="feedback" role="status">Введи три слова на английском или перевод фразы.</p><p class="feedback" id="puzzle-help">Если не получится, напиши мне.</p></form><p class="endnote">Три песни. Одна фраза.</p>
+</div>
+<div class="reveal" id="reveal" hidden><div id="envelope-scene"><p class="kicker">Всё сошлось</p><h2 tabindex="-1" id="win">Для тебя есть письмо</h2><div class="envelope" id="envelope" aria-hidden="true"><div class="flap"></div><span class="stamp">♥</span></div><button class="primary" type="button" id="open">Распечатать конверт</button></div>
+<article class="letter" id="letter" hidden><p class="kicker">Только для тебя</p><h2 tabindex="-1" id="birthday">С днём рождения и с Наступающим новым годом!</h2>
+<section style="--i:0"><h3>Открытка</h3><p>Мне нравится, что твой день рождения почти под Новый год. Вокруг все загадывают желания... Бу! Думала просто будешь читать нейрослоп? </p></section>
+<section style="--i:1"><h3>О чём я думаю</h3><p>С днём рождение, надеюсь ты дошла до этого письма и сама разгадала загадку, так ведь?) стрёмный способ поздравить, не так ли? Просто для меня лучшим подарком не является дорогие вещи или подарки, лучшим подарком является - воспоминание, надеюсь и для тебя тоже, ведь приятно и тепло на душе когда есть такие воспоминание, надеюсь я смог подарить такое?</p></section>
+<section style="--i:2"><h3>Чего я тебе желаю</h3><p>Пусть в новом году у тебя будет время на то, чего хочется именно тебе. Желаю тебе чаще смеяться до слёз, смелее пробовать то, что давно откладывала, и знать, что рядом есть люди, с которыми можно быть собой. Не загоняй себя никогда и не депрессуй из-за чужих высказывании, наслаждайся каждыми моментами в жизни, ведь для этого она и создана, как там говорится в песне? а да, "Everything that kills me makes me feel alive", - Counting Stars, ну вот, работай дальше, ведь в этот период жизни ты строишь свое будущее которое будет у тебя. Надеюсь новый год и своё день рождение проведёшь в кругу близких людей и отпразднуешь хорошо! </p></section>
+<p class="signature">Али</p></article><button class="quiet again" id="again" type="button" hidden>Пройти ещё раз</button></div></main>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m4 8 8 8 8-8"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17c0-3-4-3.6-4-8a7 7 0 1 1 14 0c0 4.4-4 5-4 8H9Zm1 4h4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.4Q6 2 8.1 3.1l13 7.6q2 1.3 0 2.6l-13 7.6Q6 22 6 19.6Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><rect x="5" y="3" width="5" height="18" rx="1"/><rect x="14" y="3" width="5" height="18" rx="1"/></g></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 5q0-2 1.7-1l11.7 7.1q1.5.9 0 1.8L6.7 20Q5 21 5 19Z"/><path stroke-width="3" d="M19 5v14"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 6h1c6 0 8 12 14 12h3m-3-3 3 3-3 3M3 18h1q2.5 0 5-3.5M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M5 15q-2-1-2-4V9a4 4 0 0 1 4-4h13m-3-3 3 3-3 3m2 1q2 1 2 4v2a4 4 0 0 1-4 4H4m3-3-3 3 3 3"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 10l5 5m0-5-5 5"/></symbol>
+  <symbol id="i-art" viewBox="0 0 72 72">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2=".38" y2="1">
+        <stop stop-color="#1a173e"/><stop offset=".5" stop-color="#885578"/><stop offset=".82" stop-color="#ffb785"/>
+      </linearGradient>
+      <radialGradient id="moonlight"><stop stop-color="#ffdaa1" stop-opacity=".78"/><stop offset="1" stop-color="#ffd794" stop-opacity="0"/></radialGradient>
+    </defs>
+    <path fill="url(#sky)" d="M0 0h72v72H0z"/>
+    <circle fill="url(#moonlight)" cx="44" cy="30" r="30"/><circle cx="44" cy="30" r="13" fill="#ffebc7"/>
+    <path fill="#ffefd2" d="m13 9 .8 3.2L17 13l-3.2.8L13 17l-.8-3.2L9 13l3.2-.8ZM25 21h1v1h-1zM6 32h1v1H6zM36 7h1v1h-1zM61 17h1v1h-1zM56 6h1v1h-1z"/>
+    <path fill="#8d516a" d="M0 51 17 38 29 44 41 34 48 39 56 37 72 47V72H0Z"/>
+    <path fill="#412851" d="M0 39 8 42 14 41 35 52 50 46 54 47 72 36V72H0Z"/>
+    <path fill="#19172e" d="M0 48 10 53 19 56 24 60 33 59 48 54 64 52 72 47V72H0Zm9 7 4-23 4 23Zm8 4 4-16 3 16Zm42-4 4-24 4 24Zm-6 0 3-12 3 12Z"/>
+  </symbol>
+</svg>
+<audio id="track-audio" preload="auto" hidden></audio>
+<dialog id="player" class="lyrics-player" aria-labelledby="playing" aria-describedby="artist">
+  <div class="player-top">
+    <button type="button" id="collapse" class="top-action" aria-label="Свернуть плеер" autofocus>
+      <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span>К песням</span>
+    </button>
+    <button type="button" id="song-part" class="top-action" aria-controls="chapters" aria-expanded="false">
+      <span class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span id="section-title"></span>
+      <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+    </button>
+    <button type="button" id="hint-button" class="top-action" aria-label="Подсказка" aria-controls="track-hint" aria-expanded="false">
+      <svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg><span>Подсказка</span>
+    </button>
+    <nav id="chapters" class="player-menu" aria-label="Перейти к части песни" hidden></nav>
+    <div id="track-hint" class="player-menu" hidden></div>
+  </div>
+  <div class="stage">
+    <div id="lyrics" role="region" aria-label="Текст песни" tabindex="0" lang="en"></div>
+    <p id="tab-tip" role="status" hidden>Квест открыт в исходной вкладке.</p>
+    <div id="rehearse" hidden>
+      <button type="button" id="replay-clue"><svg class="icon" aria-hidden="true"><use href="#i-repeat"/></svg> Ещё раз <time></time></button>
+      <button type="button" id="leave-clue" aria-label="Вернуться к полному тексту"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <button type="button" id="follow" hidden>К текущей строке</button>
+  </div>
+  <div class="dock">
+    <div class="song-info">
+      <svg class="art" aria-hidden="true"><use href="#i-art"/></svg>
+      <div lang="en"><strong id="playing"></strong><span id="artist">Ax and the Hatchetmen</span></div>
+    </div>
+    <div class="transport">
+      <button type="button" id="shuffle" aria-pressed="false" aria-label="Вперемешку"><svg class="icon" aria-hidden="true"><use href="#i-shuffle"/></svg></button>
+      <button type="button" id="prev" aria-label="Предыдущая песня"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button type="button" id="play-track" aria-label="Слушать"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+      <button type="button" id="next" aria-label="Следующая песня"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button type="button" id="repeat" aria-pressed="false" aria-label="Повтор песни"><svg class="icon" aria-hidden="true"><use href="#i-repeat"/></svg></button>
+    </div>
+    <div class="timeline">
+      <time id="track-time">0:00</time>
+      <input id="seek-track" aria-label="Позиция воспроизведения" type="range" min="0" max="1" step="0.01" value="0" disabled>
+      <time id="duration">0:00</time>
+    </div>
+    <div class="volume">
+      <button type="button" id="mute" aria-label="Выключить звук"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg></button>
+      <input type="range" id="volume" min="0" max="1" value="1" step="0.01" aria-label="Громкость">
+    </div>
+    <p id="audio-note" role="status"></p>
+  </div>
+</dialog>
+<div id="mini" hidden>
+  <button type="button" id="expand" aria-label="Показать текст песни">
+    <svg class="art" aria-hidden="true"><use href="#i-art"/></svg>
+    <span><strong id="mini-title" lang="en"></strong><small id="mini-section"></small></span>
+  </button>
+  <button type="button" id="mini-play" aria-label="Слушать"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></button>
+  <button type="button" id="close-player" aria-label="Остановить и закрыть плеер"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+</div>
+<script src="lyrics.js"></script>
+<script src="player.js"></script>
+<script>
+const byId=id=>document.getElementById(id);
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const el={puzzle:byId('puzzle'),reveal:byId('reveal'),scene:byId('envelope-scene'),letter:byId('letter'),again:byId('again'),form:byId('unlock'),guess:byId('guess'),feedback:byId('feedback'),canvas:byId('snow'),envelope:byId('envelope')};
+const normalize=s=>s.toLowerCase().normalize('NFKC').replace(/[^a-zа-яё\s]+/giu,' ').trim().replace(/\s+/g,' ');
+let misses=0,opening=false,paused=motion.matches,frame=0,last=0,w=0,h=0,flakes=[];
+function focusScene(id){byId(id).focus({preventScroll:true});window.scrollTo({top:0,behavior:paused?'instant':'smooth'});}
+function sparkle(){if(paused)return;for(let i=0;i<19;i++){const s=document.createElement('span'),a=i/19*Math.PI*2,d=70+Math.random()*125;s.className='burst';s.setAttribute('aria-hidden','true');s.style.setProperty('--x',Math.cos(a)*d+'px');s.style.setProperty('--y',Math.sin(a)*d+'px');s.style.setProperty('--r',i*31+'deg');s.textContent=i%4===0?'♥':'✧';document.body.append(s);setTimeout(()=>s.remove(),1250);}}
+el.form.addEventListener('submit',e=>{e.preventDefault();const g=normalize(el.guess.value);
+if(g===window.songbook.map(song=>song.clue.word).join(' ')||['время мечтать','пора мечтать','время для мечты','время для мечтаний'].includes(g)){closePlayer();el.puzzle.hidden=true;el.reveal.hidden=false;focusScene('win');sparkle();return;}
+misses++;el.feedback.textContent=misses<2?'Пока не та фраза. Проверь порядок и загляни в подсказки.':misses===2?'Открой подсказки и нажми на таймкоды. В каждой песне ищи одно слово.':'Собери выделенные слова в порядке песен. Можно ввести фразу по-русски.';el.guess.setAttribute('aria-invalid','true');el.form.classList.remove('wrong');void el.form.offsetWidth;el.form.classList.add('wrong');});
+el.guess.addEventListener('input',()=>el.guess.removeAttribute('aria-invalid'));
+byId('open').addEventListener('click',()=>{if(opening)return;opening=true;el.envelope.classList.add('open');sparkle();setTimeout(()=>{el.scene.hidden=true;el.letter.hidden=false;el.again.hidden=false;focusScene('birthday');},paused?0:610);});
+el.again.addEventListener('click',()=>{opening=false;misses=0;el.puzzle.hidden=false;el.reveal.hidden=true;el.letter.hidden=true;el.scene.hidden=false;el.again.hidden=true;el.envelope.classList.remove('open');el.form.reset();el.guess.removeAttribute('aria-invalid');el.feedback.textContent='Введи три слова на английском или перевод фразы.';document.querySelectorAll('details').forEach(d=>d.open=false);focusScene('guess');});
+const player=byId('player');
+new MutationObserver(animate).observe(player,{attributes:true,attributeFilter:['open']});
+const ctx=el.canvas.getContext('2d');
+function resize(){w=window.innerWidth;h=window.innerHeight;const d=Math.min(window.devicePixelRatio||1,2);el.canvas.width=w*d;el.canvas.height=h*d;if(!ctx)return;ctx.setTransform(d,0,0,d,0,0);flakes=Array.from({length:Math.min(100,Math.round(w/10)+20)},()=>({x:Math.random()*w,y:Math.random()*h,r:.65+Math.random()*2,v:13+Math.random()*35,a:.24+Math.random()*.63}));}
+function draw(t){frame=0;if(paused||document.hidden||!ctx)return;const dt=last?Math.min((t-last)/1000,.05):0;last=t;ctx.clearRect(0,0,w,h);for(const p of flakes){p.y+=p.v*dt;p.x+=Math.sin(t/1900+p.r)*p.v*.27*dt;if(p.y>h+4){p.y=-4;p.x=Math.random()*w;}if(p.x>w+6)p.x=-6;if(p.x<-6)p.x=w+6;ctx.beginPath();ctx.fillStyle='rgba(255,240,235,'+p.a+')';ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();}frame=requestAnimationFrame(draw);}
+function animate(){document.body.classList.toggle('still',paused);if(frame)cancelAnimationFrame(frame);frame=0;last=0;if(!paused&&!document.hidden&&!player.open&&ctx)frame=requestAnimationFrame(draw);}
+motion.addEventListener?.('change',e=>{paused=e.matches;animate();});window.addEventListener('resize',resize);document.addEventListener('visibilitychange',animate);
+for(let i=0;i<54;i++){const s=document.createElement('i');s.className='star';const z=1+Math.random()*2;Object.assign(s.style,{left:Math.random()*100+'%',top:Math.random()*73+'%',width:z+'px',height:z+'px',animationDelay:-Math.random()*6+'s'});byId('stars').append(s);}
+for(let i=0;i<25;i++){const s=document.createElement('i');Object.assign(s.style,{left:Math.random()*100+'%',top:-Math.random()*32+'px',animationDelay:-Math.random()*5+'s'});byId('lights').append(s);}
+for(let i=0;i<31;i++){const x=i*34-12,y=223+(i*9%27),s=20+(i*13%59);const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M '+x+' '+(y-s)+' l '+(-s*.19)+' '+(s*.4)+' h '+(s*.09)+' l '+(-s*.16)+' '+(s*.27)+' h '+(s*.1)+' l '+(-s*.13)+' '+(s*.27)+' h '+(s*.58)+' l '+(-s*.13)+' '+(-s*.27)+' h '+(s*.1)+' l '+(-s*.16)+' '+(-s*.27)+' h '+(s*.09)+' Z');path.setAttribute('fill',i%2?'#201c32':'#151729');byId('pines').append(path);}
+resize();animate();
+</script></body></html>
